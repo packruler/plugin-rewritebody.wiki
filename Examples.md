@@ -1,12 +1,12 @@
 # theme.park Support
 
-#### traefik.yml
+### traefik.yml
 
 Add the following to your static `traefik` config. 
 
 *As of `2022-04-15`:* you will need to use `localPlugins` rather than `plugins`. More information: https://traefik.io/blog/using-private-plugins-in-traefik-proxy-2-5/
 
-```yaml traefik.yml
+```yaml
 pilot:
   token = "xxxx" # Update to your pilot token
 
@@ -17,7 +17,7 @@ experimental:
       version: "v0.4.1"
 ```
 
-#### (dynamic)/middleware.yml
+### (dynamic)/middleware.yml
 
 ```yaml
 http:
@@ -32,7 +32,7 @@ http:
 
 In the above example you can set the environment variable `THEME` to the name of the theme you want to use. Update `sonarr` to match the app base.
 
-#### (dynamic)/headers.yml (optional)
+### (dynamic)/headers.yml (optional)
 
 ```yaml
 http:
