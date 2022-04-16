@@ -40,7 +40,7 @@ http:
     theme-headers:
       headers:
         customRequestHeaders:
-          accept-encoding: gzip;1.0,deflate;0.5,identity;0.1,br;0.1
+          accept-encoding: gzip;1.0,deflate;0.5,identity;0.1
 ```
 
 This is an example of how to set request headers to prioritize supported encoding. Brotli support is technically included but is not reliable yet.
